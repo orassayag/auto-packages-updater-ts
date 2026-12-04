@@ -1,4 +1,10 @@
 allowBuilds:
   esbuild: true
 minimumReleaseAgeExclude:
-  - prettier@3.10.2
+  - '@inversifyjs/common@2.0.3'
+  - '@inversifyjs/container@3.2.1'
+  - '@inversifyjs/core@15.1.1'
+  - '@inversifyjs/plugin@0.3.3'
+  - '@inversifyjs/prototype-utils@0.2.3'
+  - '@inversifyjs/reflect-metadata-utils@1.5.2'
+  - inversify@8.3.1
