@@ -1,10 +1,14 @@
 allowBuilds:
   esbuild: true
 minimumReleaseAgeExclude:
-  - '@inversifyjs/common@2.0.3'
-  - '@inversifyjs/container@3.2.1'
-  - '@inversifyjs/core@15.1.1'
-  - '@inversifyjs/plugin@0.3.3'
-  - '@inversifyjs/prototype-utils@0.2.3'
-  - '@inversifyjs/reflect-metadata-utils@1.5.2'
-  - inversify@8.3.1
+  - '@typescript-eslint/eslint-plugin@8.75.0'
+  - '@typescript-eslint/parser@8.75.0'
+  - '@typescript-eslint/project-service@8.75.0'
+  - '@typescript-eslint/scope-manager@8.75.0'
+  - '@typescript-eslint/tsconfig-utils@8.75.0'
+  - '@typescript-eslint/type-utils@8.75.0'
+  - '@typescript-eslint/types@8.75.0'
+  - '@typescript-eslint/typescript-estree@8.75.0'
+  - '@typescript-eslint/utils@8.75.0'
+  - '@typescript-eslint/visitor-keys@8.75.0'
+  - typescript-eslint@8.75.0
