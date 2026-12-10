@@ -1,4 +1,5 @@
 allowBuilds:
   esbuild: true
 minimumReleaseAgeExclude:
-  - eslint-config-prettier@10.2.0
+  - '@rolldown/binding-win32-x64-msvc@1.5.0'
+  - '@types/node@26.6.12'

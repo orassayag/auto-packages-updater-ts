@@ -102,9 +102,9 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@rolldown/binding-win32-x64-msvc": "^1.4.0",
+    "@rolldown/binding-win32-x64-msvc": "^1.5.0",
     "@types/fs-extra": "^11.0.4",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/semver": "^7.8.0",
     "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.75.0",
