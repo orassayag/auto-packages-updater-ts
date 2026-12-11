@@ -1,5 +1,5 @@
 allowBuilds:
   esbuild: true
 minimumReleaseAgeExclude:
-  - '@rolldown/binding-win32-x64-msvc@1.5.0'
-  - '@types/node@26.6.12'
+  - eslint-scope@9.1.3
+  - eslint@10.17.0
